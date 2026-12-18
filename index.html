@@ -194,6 +194,8 @@ footer {
 
 // CONFIGURATION SUPABASE
 
+// CONFIGURATION SUPABASE
+
 const SUPABASE_URL =
 "https://lmtmyikygovrtcghgplt.supabase.co";
 
@@ -204,7 +206,8 @@ const db = window.supabase.createClient(
     SUPABASE_URL,
     SUPABASE_KEY
 );
-);
+
+let currentUser = null;
 
 let currentUser = null;
 
