@@ -192,15 +192,18 @@ footer {
 
 // CONFIGURATION SUPABASE
 
+// CONFIGURATION SUPABASE
+
 const SUPABASE_URL =
 "https://lmtmyikygovrtcghgplt.supabase.co";
 
-const SUPABASE_KEY = "TA_CLE_SUPABASE";
-"
-sb_publishable_ipvlyA7bIpSt9iVOxpChMA_xgV0QM4M
+const SUPABASE_KEY =
+"sb_publishable_ipvlyA7bIpSt9iVOxpChMA_xgV0QM4M";
+
 const db = window.supabase.createClient(
     SUPABASE_URL,
     SUPABASE_KEY
+);
 );
 
 let currentUser = null;
